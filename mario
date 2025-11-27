@@ -1,0 +1,17 @@
+# 1. Defining a Dictionary
+student_record = {
+    'Name': 'Mia',
+    'Age': 20,
+    'Courses': ['Calculus', 'Python', 'History']
+}
+
+# 2. Accessing a value using its key
+student_name = student_record['Name']
+print(f"Student Name: {student_name}")
+
+# 3. Adding a new key-value pair
+student_record['GPA'] = 3.85
+
+# 4. Printing the updated dictionary
+print("\n--- Updated Student Record ---")
+print(student_record)
